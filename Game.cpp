@@ -2,6 +2,7 @@
 #include "ClothingItem.h"
 #include "sgg/graphics.h"
 //Geiaaa
+//geia sou k sena
 // Αόρατη περιοχή πάνω στην πόρτα της 
 class Door : public GameObject {
 private:
