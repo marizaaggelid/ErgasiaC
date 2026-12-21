@@ -4,7 +4,7 @@
 #include "Door.h"
 //Geiaaahhhhhhh
 // geia soy marizaκκκκκκ
-//new changes
+//new changes to door.h and door.cpp
 Game::Game() {}
 
 Game::~Game() {
