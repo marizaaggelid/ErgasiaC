@@ -49,4 +49,4 @@ void Location::draw() {
             obj->draw();
         }
     }
-}88\
+}

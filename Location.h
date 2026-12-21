@@ -11,7 +11,7 @@ private:
 
 public:
     Location(const std::string& id, const std::string& bg = "");
-    ~Location();
+    virtual ~Location();
 
     void addObject(GameObject* obj);
     void update(float dt);
