@@ -8,11 +8,10 @@ protected:
 	int m_target;    // σε ποια πίστα οδηγεί
 	float m_startX;  // πού εμφανίζεται το κορίτσι
 public:
-	Door(const std::string& name, float x, float y, float w, float h, int target, float startX)
-		: GameObject(name, x, y, w, h), m_target(target), m_startX(startX) {
-	}
-	void update(float dt) override {}
-	void draw() override {}
+	Door(const std::string& name, float x, float y, float w, float h, int target, float startX);
+		
+	void update(float dt) override;
+	void draw() override;
 	void onClick(Game& game) override;
 		
 };
