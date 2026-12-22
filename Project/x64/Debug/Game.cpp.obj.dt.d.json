@@ -1,10 +1,17 @@
 {
     "Version": "1.2",
     "Data": {
+<<<<<<< HEAD
         "Source": "c:\\users\\mariz\\source\\repos\\ergasiac\\game.cpp",
         "ProvidedModule": "",
         "Includes": [
             "c:\\users\\mariz\\source\\repos\\ergasiac\\game.h",
+=======
+        "Source": "c:\\users\\user\\source\\repos\\ergasiac\\game.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\user\\source\\repos\\ergasiac\\game.h",
+>>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\vector",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\yvals_core.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime.h",
@@ -99,15 +106,25 @@
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\iosfwd",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\cctype",
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\ctype.h",
+<<<<<<< HEAD
             "c:\\users\\mariz\\source\\repos\\ergasiac\\location.h",
             "c:\\users\\mariz\\source\\repos\\ergasiac\\gameobject.h",
             "c:\\users\\mariz\\source\\repos\\ergasiac\\player.h",
+=======
+            "c:\\users\\user\\source\\repos\\ergasiac\\location.h",
+            "c:\\users\\user\\source\\repos\\ergasiac\\gameobject.h",
+            "c:\\users\\user\\source\\repos\\ergasiac\\player.h",
+>>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\cmath",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\algorithm",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_heap_algorithms.hpp",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_int128.hpp",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_minmax.hpp",
+<<<<<<< HEAD
             "c:\\users\\mariz\\source\\repos\\ergasiac\\include\\sgg\\graphics.h",
+=======
+            "c:\\users\\user\\source\\repos\\ergasiac\\include\\sgg\\graphics.h",
+>>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\functional",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\typeinfo",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime_typeinfo.h",
@@ -116,10 +133,15 @@
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\list",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\xbit_ops.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\xnode_handle.h",
+<<<<<<< HEAD
             "c:\\users\\mariz\\source\\repos\\ergasiac\\include\\sgg\\scancodes.h",
             "c:\\users\\mariz\\source\\repos\\ergasiac\\clothingitem.h",
             "c:\\users\\mariz\\source\\repos\\ergasiac\\door.h",
             "c:\\users\\mariz\\source\\repos\\ergasiac\\room.h"
+=======
+            "c:\\users\\user\\source\\repos\\ergasiac\\include\\sgg\\scancodes.h",
+            "c:\\users\\user\\source\\repos\\ergasiac\\clothingitem.h"
+>>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

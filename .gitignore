@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prerequisites
 *.d
 
@@ -72,3 +73,11 @@ Testing/
 bin/*
 !bin/assets/
 !bin/assets/**
+=======
+.vs/
+x64/
+Debug/
+Release/
+ipch/
+.vs/
+>>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681

@@ -2,7 +2,11 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
+<<<<<<< HEAD
       <FullPath>C:\Users\mariz\source\repos\ErgasiaC\bin\Project.exe</FullPath>
+=======
+      <FullPath>C:\Users\User\source\repos\ErgasiaC\bin\Project.exe</FullPath>
+>>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

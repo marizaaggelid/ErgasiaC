@@ -1,2 +1,6 @@
 PlatformToolSet=v145:VCToolArchitecture=Native64Bit:VCToolsVersion=14.51.36231:VCServicingVersionATL=14.51.36244:VCServicingVersionCrtHeaders=14.51.36244:VCServicingVersionCompilers=14.51.36260:TargetPlatformVersion=10.0.26100.0:
+<<<<<<< HEAD
 Debug|x64|C:\Users\mariz\source\repos\ErgasiaC\|
+=======
+Debug|x64|C:\Users\User\source\repos\ErgasiaC\|
+>>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681
