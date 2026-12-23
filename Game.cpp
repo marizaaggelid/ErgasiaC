@@ -1,10 +1,32 @@
 #include "Game.h"
 #include "ClothingItem.h"
-#include "Door.h"
 #include "sgg/graphics.h"
-#include "Room.h"
+//Geiaaa
+//geia sou k sena
+// Αόρατη περιοχή πάνω στην πόρτα της 
+class Door : public GameObject {
+private:
+    int m_target;    // σε ποια πίστα οδηγεί
+    float m_startX;  // πού εμφανίζεται το κορίτσι
 
+public:
+    Door(const std::string& name, float x, float y, float w, float h, int target, float startX)
+        : GameObject(name, x, y, w, h), m_target(target), m_startX(startX) {
+    }
 
+    void update(float dt) override {}
+    void draw() override {}
+
+    void onClick(Game& game) override {
+        if (game.getPlayer().isDressed()) {
+            game.goTo(m_target, m_startX);
+            game.setMessage("Great!");
+        }
+        else {
+            game.setMessage("It is cold! Wear your hat and gloves first.");
+        }
+    }
+};
 Game::Game() {}
 
 Game::~Game() {
@@ -17,7 +39,10 @@ Game::~Game() {
 void Game::init() {
     graphics::setFont("assets/font.ttf");
 
-    Location* room = new Room();
+    Location* room = new Location("Room", "assets/room.png");
+    room->addObject(new ClothingItem("Hat", 2.7f, 7.7f));
+    room->addObject(new ClothingItem("Gloves", 12.2f, 7.1f));
+    room->addObject(new Door("DoorToHall", 9.35f, 4.9f, 1.7f, 5.0f, 1, 3.5f));
 
     Location* hall = new Location("Hall", "assets/hallway.png");
     hall->addObject(new Door("DoorOutside", 8.2f, 4.1f, 2.9f, 6.4f, 2, 8.0f));

@@ -4,7 +4,7 @@
 #include "GameObject.h"
 #include "sgg/graphics.h"
 
-// Το κοριτσάκι. Τα m_x, m_y είναι το σημείο ανάμεσα στα πόδια της
+// Το κοριτσάκι. Τα m_x, m_y είναι το σημείο ανάμεσα στα πόδια της.
 class Player : public GameObject {
 private:
     float m_targetX, m_targetY;
