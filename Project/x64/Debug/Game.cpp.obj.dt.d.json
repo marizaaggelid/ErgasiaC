@@ -117,9 +117,7 @@
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\xbit_ops.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\xnode_handle.h",
             "c:\\users\\mariz\\source\\repos\\ergasiac\\include\\sgg\\scancodes.h",
-            "c:\\users\\mariz\\source\\repos\\ergasiac\\clothingitem.h",
-            "c:\\users\\mariz\\source\\repos\\ergasiac\\door.h",
-            "c:\\users\\mariz\\source\\repos\\ergasiac\\room.h"
+            "c:\\users\\mariz\\source\\repos\\ergasiac\\clothingitem.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
