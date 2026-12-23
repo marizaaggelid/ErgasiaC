@@ -14,6 +14,8 @@ public:
     bool hasHat = false;
 
     bool hasGloves = false;
+    bool hasCoat = false;
+    bool hasKey = false;
 
     Player(float x, float y)
         : GameObject("Girl", x, y, 1.2f, 3.0f), m_targetX(x), m_targetY(y) {
