@@ -149,18 +149,22 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\Room.cpp" />
     <ClCompile Include="ClothingItem.cpp" />
     <ClCompile Include="Door.cpp" />
     <ClCompile Include="Game.cpp" />
     <ClCompile Include="Location.cpp" />
+    <ClCompile Include="LockedDoor.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\Room.h" />
     <ClInclude Include="ClothingItem.h" />
     <ClInclude Include="Door.h" />
     <ClInclude Include="Game.h" />
     <ClInclude Include="GameObject.h" />
     <ClInclude Include="Location.h" />
+    <ClInclude Include="LockedDoor.h" />
     <ClInclude Include="Player.h" />
   </ItemGroup>
   <ItemGroup>

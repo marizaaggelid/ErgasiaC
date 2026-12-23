@@ -5,8 +5,8 @@
 
 class Location {
 private:
-    std::string m_id;
-    std::string m_background;
+    std::string m_id; 
+    std::string m_background; 
     std::vector<GameObject*> m_objects; // Δομή STL
 
 public:

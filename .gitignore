@@ -1,50 +1,38 @@
-<<<<<<< HEAD
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
+# Visual Studio / C++ build & cache
+.vs/
+ipch/
+x64/
+Debug/
+Release/
+*.tlog
 *.obj
-
-# Precompiled Headers
+*.o
+*.lo
+*.slo
+*.ilk
+*.pdb
+*.d
 *.gch
 *.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-# Fortran module files
 *.mod
 *.smod
-
-# Compiled Static libraries
 *.lai
 *.la
 *.a
 *.lib
-
-# Executables
 *.exe
 *.out
 *.app
+*.so
+*.dylib
+*.dll
+*.so.*
+*.dwo
 
-# Build directories
+# CMake / build folders
 [Bb]uild/
 [Bb]uild-*/
 cmake-build-*/
-
-# CMake generated files
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
@@ -52,32 +40,17 @@ Makefile
 install_manifest.txt
 compile_commands.json
 
-# Temporary files
+# Temp, logs & package managers
 *.tmp
 *.log
 *.bak
 *.swp
-
-# vcpkg
 vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
 Testing/
 .cache/
 
-.vs/
+# SGG assets (κράτα τα assets, αγνόησε τα υπόλοιπα του bin)
 !bin/
 bin/*
 !bin/assets/
 !bin/assets/**
-=======
-.vs/
-x64/
-Debug/
-Release/
-ipch/
-.vs/
->>>>>>> b65934d0b6656a742e25cfb4507da5b3aac0d681

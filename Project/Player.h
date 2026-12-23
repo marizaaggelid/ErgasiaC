@@ -21,7 +21,8 @@ public:
     
     void walkTo(float x, float y) {
         m_targetX = std::clamp(x, 1.0f, 15.0f);
-        m_targetY = std::clamp(y, 6.8f, 8.6f); // μένει πάνω στο πάτωμα
+        // διορθωμένα για να μένει στο πάτωμα 
+        m_targetY = std::clamp(y, 8.0f, 8.6f); // μένει πάνω στο πάτωμα
     }
 
     void placeAt(float x, float y) {
